@@ -1,16 +1,40 @@
-## Hi there 👋
+# Jeunesles — Furniture & Home Living
 
-<!--
-**jeunesles/jeunesles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Jeunesles is a furniture and home living brand focused on contemporary design, comfort, functionality, and elegant interior spaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to help customers create welcoming environments that reflect their individual lifestyles.
+
+## Product Categories
+
+- Living Room Furniture
+- Bedroom Furniture
+- Dining Room Furniture
+- Office Furniture
+- Home Decor
+- Storage and Organization
+
+## Our Mission
+
+To bring together stylish and functional furniture concepts that enhance everyday living.
+
+## Our Values
+
+- Quality and attention to detail
+- Contemporary design
+- Comfort and functionality
+- Customer satisfaction
+- Elegance and simplicity
+
+## Website
+
+https://jeunesles.github.io
+
+## About This Repository
+
+This repository contains the website project for Jeunesles, developed to showcase its brand identity and furniture collection.
+
+---
+
+© 2026 Jeunesles. All rights reserved.
